@@ -351,7 +351,7 @@ export default function AcceptInvitePage() {
       <div className="shell" style={{ maxWidth: 480, margin: "0 auto", padding: "2rem" }}>
         <div className="brand-mark" style={{ marginBottom: "1rem" }}>
           <div className="brand-seal">
-            <img src="/confidel-logo.png" alt="Confidel" style={{ width: "100%", height: "100%", objectFit: "contain", borderRadius: "50%" }} />
+            <img src="/confidel-logo.png?v=20261209" alt="Confidel" style={{ width: "100%", height: "100%", objectFit: "contain", borderRadius: "50%" }} />
           </div>
           <div>
             <p className="brand-title">Confidel</p>

@@ -249,7 +249,7 @@ export function OwnerDashboard() {
           <div className="brand-mark">
             <div className="brand-seal">
               <img
-                src="/confidel-logo.png"
+                src="/confidel-logo.png?v=20261209"
                 alt="Confidel"
                 style={{ width: "100%", height: "100%", objectFit: "contain", borderRadius: "50%" }}
               />
